@@ -1,0 +1,23 @@
+# Backend
+fastapi
+uvicorn
+pydantic
+
+# Frontend
+streamlit
+requests
+
+# NLP / ML (remove any your code does not import)
+spacy
+transformers
+torch
+scikit-learn
+numpy
+pandas
+
+# Retrieval (RAG)
+faiss-cpu
+sentence-transformers
+
+# Language detection
+langdetect
